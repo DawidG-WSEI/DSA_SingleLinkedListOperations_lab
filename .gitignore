@@ -1,0 +1,30 @@
+# IDEs and Local settings
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# User-specific files (e.g., from Visual Studio, Rider, etc.)
+*.suo
+*.rsuser
+*.ide-sh
+
+# Profiler, test, and code coverage results
+TestResults/
+*.coverage
+*.coveragexml
+
+# NuGet Packages
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Mac/Linux junk files (just in case)
+.DS_Store
+Thumbs.db
