@@ -1,4 +1,5 @@
 # Single Linked List Operations in C#
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Overview
 This repository contains a custom implementation of a generic Single Linked List (`Node<T>`) in C#. The code was developed as part of a laboratory assignment for the **Algorithms and Data Structures** university course. It solves a series of 8 specific algorithmic tasks designed to practice pointer manipulation and data structure management.
@@ -43,3 +44,6 @@ The script is designed to run as a simple console application. Simply compile an
 ## Technologies Used
 * **Language:** C#
 * **Concepts:** Generics (`<T>`), Recursion, In-place pointer manipulation, Memory management.
+
+## License
+This project is licensed under the [MIT License](LICENSE.md) - see the LICENSE.md file for details.
